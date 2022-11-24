@@ -9,10 +9,9 @@
 <img src="https://user-images.githubusercontent.com/105592874/203803704-e4bada89-728a-4541-9b14-a132e77677ee.png" width=750>
 </div>
 
-# Explication du fonctionnement du moteur
+# Workflow
 
-Notre moteur fonctionne actuellement avec 4 projets : Engine, Scripting, Editor et Game
-
+Our Engine is working with 4 main projects : Engine, Scripting, Editor and Game
 
 
 ## Engine (DLL)
