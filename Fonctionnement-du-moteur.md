@@ -1,7 +1,13 @@
-![Engine_Milestone_02.drawio](https://user-images.githubusercontent.com/105592874/203803690-30549a62-461e-40da-b996-714b163fba83.png)
+# Flow control
 
-# UML ([Here](https://app.diagrams.net/#G1GhqUt337H1CQWdapmjN25yFj7M9Qk4D9))
-![EngineArchitecture.drawio](https://user-images.githubusercontent.com/105592874/203803704-e4bada89-728a-4541-9b14-a132e77677ee.png)
+<div align="center">
+<img src="https://user-images.githubusercontent.com/105592874/203803690-30549a62-461e-40da-b996-714b163fba83.png" width=750>
+</div>
+
+# UML
+<div align="center">
+<img src="https://user-images.githubusercontent.com/105592874/203803704-e4bada89-728a-4541-9b14-a132e77677ee.png" width=750>
+</div>
 
 # Explication du fonctionnement du moteur
 
